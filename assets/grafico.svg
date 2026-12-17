@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+<rect width="760" height="380" fill="#120d0a"/>
+<text x="36" y="44" fill="#fff7ed" font-family="sans-serif" font-size="24" font-weight="bold">ARA 1083 — mean risk per system (0-10)</text>
+<text x="36" y="106" fill="#e7ddd2" font-family="sans-serif" font-size="17">Fire</text>
+<rect x="170" y="84" width="520" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="170" y="84" width="261.3" height="30" rx="15" fill="#ef4444"/>
+<text x="700" y="106" fill="#fff7ed" font-family="sans-serif" font-size="17" font-weight="bold">5.02</text>
+<text x="36" y="178" fill="#e7ddd2" font-family="sans-serif" font-size="17">Electrical</text>
+<rect x="170" y="156" width="520" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="170" y="156" width="249.6" height="30" rx="15" fill="#ff8a3d"/>
+<text x="700" y="178" fill="#fff7ed" font-family="sans-serif" font-size="17" font-weight="bold">4.80</text>
+<text x="36" y="250" fill="#e7ddd2" font-family="sans-serif" font-size="17">Structural</text>
+<rect x="170" y="228" width="520" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="170" y="228" width="206.7" height="30" rx="15" fill="#facc15"/>
+<text x="700" y="250" fill="#fff7ed" font-family="sans-serif" font-size="17" font-weight="bold">3.98</text>
+<text x="36" y="322" fill="#e7ddd2" font-family="sans-serif" font-size="17">Hydraulic</text>
+<rect x="170" y="300" width="520" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="170" y="300" width="248.3" height="30" rx="15" fill="#38bdf8"/>
+<text x="700" y="322" fill="#fff7ed" font-family="sans-serif" font-size="17" font-weight="bold">4.78</text>
+</svg>
