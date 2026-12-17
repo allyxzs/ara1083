@@ -1,0 +1,40 @@
+{
+  "buildings": [
+    {
+      "name": "Torre Aurora",
+      "floors": 18,
+      "occupancy": 420,
+      "fire": 8.2,
+      "electrical": 6.4,
+      "structural": 4.1,
+      "hydraulic": 5.7
+    },
+    {
+      "name": "Ed. Ipê",
+      "floors": 9,
+      "occupancy": 160,
+      "fire": 5.9,
+      "electrical": 7.1,
+      "structural": 3.2,
+      "hydraulic": 4.4
+    },
+    {
+      "name": "Cond. Lago",
+      "floors": 12,
+      "occupancy": 300,
+      "fire": 3.8,
+      "electrical": 3.1,
+      "structural": 6.8,
+      "hydraulic": 6.1
+    },
+    {
+      "name": "Casa Verde",
+      "floors": 3,
+      "occupancy": 24,
+      "fire": 2.2,
+      "electrical": 2.6,
+      "structural": 1.8,
+      "hydraulic": 2.9
+    }
+  ]
+}
